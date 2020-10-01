@@ -1,4 +1,4 @@
-[School ID Forge](https://andrewperson.github.io)<br>
+[School ID Forge](https://andrewperson.github.io)
 
 ___
 
